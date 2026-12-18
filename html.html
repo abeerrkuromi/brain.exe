@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Teach the Machine — a playful game that explains how AI learns.">
+  <title>Teach the Machine | AI Training Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Teach the Machine home">
+        <span class="brand-mark">✦</span>
+        <span>teach<span class="brand-accent">the</span>machine</span>
+      </a>
+      <div class="top-stats">
+        <span class="stat-pill">⭐ <b id="header-xp">0</b> XP</span>
+        <span class="stat-pill">🏅 <b id="header-level">Rookie</b></span>
+      </div>
+    </header>
+
+    <main>
+      <section id="home-screen" class="screen hero-screen">
+        <div class="hero-copy">
+          <span class="eyebrow">WELCOME TO YOUR VERY OWN AI LAB</span>
+          <h1>Can you teach<br> a machine <span class="highlight">to learn?</span></h1>
+          <p class="hero-lede">Meet Byte! Your new robot friend knows almost nothing. Give it examples, help it spot patterns, and see how machine learning works.</p>
+          <button class="primary-btn" id="start-btn">Start training <span>➜</span></button>
+          <div class="hero-note">No coding needed · Just curiosity and a little patience</div>
+        </div>
+        <div class="hero-art" aria-label="Cute robot mascot illustration">
+          <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+          <div class="planet planet-one"></div><div class="planet planet-two"></div>
+          <div class="robot">
+            <div class="antenna"></div>
+            <div class="robot-ear left"></div><div class="robot-ear right"></div>
+            <div class="robot-face">
+              <div class="eyes"><i></i><i></i></div>
+              <div class="cheeks"><i></i><i></i></div>
+              <div class="smile"></div>
+            </div>
+            <div class="robot-body"><span>AI</span><small>learning...</small></div>
+            <div class="robot-arm left-arm"></div><div class="robot-arm right-arm"></div>
+            <div class="robot-foot left-foot"></div><div class="robot-foot right-foot"></div>
+          </div>
+          <div class="speech-bubble">Hi, I'm Byte! 🤖</div>
+          <div class="art-base"></div>
+        </div>
+      </section>
+
+      <section id="game-screen" class="screen hidden">
+        <div class="game-heading">
+          <div>
+            <span class="eyebrow">BYTE'S TRAINING JOURNEY</span>
+            <h2 id="mission-title">Mission 1: Collect examples</h2>
+            <p id="mission-subtitle">First, a machine needs information to learn from.</p>
+          </div>
+          <div class="progress-count"><b id="progress-label">1</b><span> / 5 missions</span></div>
+        </div>
+        <div class="progress-track"><div id="progress-fill"></div></div>
+
+        <div class="game-layout">
+          <aside class="mission-nav">
+            <h3>Your missions</h3>
+            <div id="mission-list"></div>
+            <div class="byte-tip"><div class="tiny-byte">🤖</div><b>Byte says</b><p id="byte-tip">Let's collect some examples!</p></div>
+          </aside>
+          <section class="mission-card">
+            <div class="mission-meta"><span id="step-tag">STEP 1 · DATA COLLECTION</span><span class="live-tag">● TRAINING LAB</span></div>
+            <div id="mission-content"></div>
+            <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+            <div class="mission-actions">
+              <span class="hint-text" id="hint-text">Choose the best answer to continue.</span>
+              <button id="check-btn" class="primary-btn" disabled>Check answer</button>
+              <button id="next-btn" class="primary-btn hidden">Next mission ➜</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="complete-screen" class="screen completion hidden">
+        <div class="confetti">✦　✧　✦　✧　✦</div>
+        <div class="complete-robot">🤖</div>
+        <span class="eyebrow">TRAINING PROGRAM COMPLETE</span>
+        <h2>You did it, <span class="highlight">AI Trainer!</span></h2>
+        <p id="final-message">Byte has learned the basics of machine learning with your help.</p>
+        <div class="result-stats">
+          <div><strong id="final-score">0/5</strong><span>Correct answers</span></div>
+          <div><strong id="final-xp">0</strong><span>XP earned</span></div>
+          <div><strong>5</strong><span>Steps explored</span></div>
+        </div>
+        <div class="certificate"><span>🏅</span><div><b>Official Byte Trainer</b><small>Curiosity-powered machine learning graduate</small></div></div>
+        <button class="primary-btn" id="replay-btn">Play again ↻</button>
+        <p class="disclaimer">This game is a simplified learning simulation. Real AI systems use mathematical models and training algorithms.</p>
+      </section>
+    </main>
+    <footer><span>✦ Made for curious minds</span><span>Teach the Machine · AI Learning Lab</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
